@@ -1,7 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { SignedIn, SignedOut } from "@clerk/nextjs";
 
 export default function Home() {
   return (
@@ -11,28 +8,18 @@ export default function Home() {
         <nav className="flex items-center justify-between">
           <div className="text-2xl font-bold text-blue-600">SnapExpense</div>
           <div className="flex gap-4">
-            <SignedOut>
-              <Link
-                href="/sign-in"
-                className="px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white"
-              >
-                Sign In
-              </Link>
-              <Link
-                href="/sign-up"
-                className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-              >
-                Get Started Free
-              </Link>
-            </SignedOut>
-            <SignedIn>
-              <Link
-                href="/dashboard"
-                className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-              >
-                Dashboard
-              </Link>
-            </SignedIn>
+            <Link
+              href="/sign-in"
+              className="px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white"
+            >
+              Sign In
+            </Link>
+            <Link
+              href="/sign-up"
+              className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
+            >
+              Get Started Free
+            </Link>
           </div>
         </nav>
       </header>
@@ -52,22 +39,12 @@ export default function Home() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-            <SignedOut>
-              <Link
-                href="/sign-up"
-                className="px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-lg hover:bg-blue-700 transition shadow-lg"
-              >
-                Start Free → 10 Receipts
-              </Link>
-            </SignedOut>
-            <SignedIn>
-              <Link
-                href="/dashboard"
-                className="px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-lg hover:bg-blue-700 transition shadow-lg"
-              >
-                Go to Dashboard
-              </Link>
-            </SignedIn>
+            <Link
+              href="/sign-up"
+              className="px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-lg hover:bg-blue-700 transition shadow-lg"
+            >
+              Start Free → 10 Receipts
+            </Link>
           </div>
 
           {/* Demo */}
@@ -269,22 +246,12 @@ export default function Home() {
                   CSV/JSON export
                 </li>
               </ul>
-              <SignedOut>
-                <Link
-                  href="/sign-up"
-                  className="block w-full py-3 text-center border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 dark:hover:bg-gray-700 transition font-semibold"
-                >
-                  Get Started
-                </Link>
-              </SignedOut>
-              <SignedIn>
-                <Link
-                  href="/dashboard"
-                  className="block w-full py-3 text-center border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 dark:hover:bg-gray-700 transition font-semibold"
-                >
-                  Go to Dashboard
-                </Link>
-              </SignedIn>
+              <Link
+                href="/sign-up"
+                className="block w-full py-3 text-center border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 dark:hover:bg-gray-700 transition font-semibold"
+              >
+                Get Started
+              </Link>
             </div>
 
             {/* Pro */}
@@ -363,22 +330,12 @@ export default function Home() {
                   Priority support
                 </li>
               </ul>
-              <SignedOut>
-                <Link
-                  href="/sign-up"
-                  className="block w-full py-3 text-center bg-white text-blue-600 rounded-lg hover:bg-blue-50 transition font-semibold"
-                >
-                  Start Free Trial
-                </Link>
-              </SignedOut>
-              <SignedIn>
-                <Link
-                  href="/dashboard"
-                  className="block w-full py-3 text-center bg-white text-blue-600 rounded-lg hover:bg-blue-50 transition font-semibold"
-                >
-                  Upgrade Now
-                </Link>
-              </SignedIn>
+              <Link
+                href="/sign-up"
+                className="block w-full py-3 text-center bg-white text-blue-600 rounded-lg hover:bg-blue-50 transition font-semibold"
+              >
+                Start Free Trial
+              </Link>
             </div>
           </div>
         </div>
@@ -391,14 +348,12 @@ export default function Home() {
           <p className="text-xl text-gray-600 dark:text-gray-400 mb-8">
             Start tracking receipts in 30 seconds.
           </p>
-          <SignedOut>
-            <Link
-              href="/sign-up"
-              className="inline-block px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-lg hover:bg-blue-700 transition shadow-lg"
-            >
-              Get Started Free
-            </Link>
-          </SignedOut>
+          <Link
+            href="/sign-up"
+            className="inline-block px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-lg hover:bg-blue-700 transition shadow-lg"
+          >
+            Get Started Free
+          </Link>
         </div>
       </main>
 
